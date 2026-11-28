@@ -173,7 +173,10 @@ body {
   cursor: not-allowed;
 }
 
-#log-in-ornament {
-  align-self: center;
-  height: 150px;
+#login {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  align-items: center;
 }
