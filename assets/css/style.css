@@ -172,3 +172,8 @@ body {
   background-image: url("/assets/buttons/search/searchused.png");
   cursor: not-allowed;
 }
+
+#log-in-ornament {
+  align-self: center;
+  height: 150px;
+}
