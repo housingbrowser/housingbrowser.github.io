@@ -8,5 +8,5 @@ if (newToken) {
 }
 
 if (localStorage.getItem("token")) {
-  window.location.href='homepage'
+  window.location.href='/homepage/'
 }
