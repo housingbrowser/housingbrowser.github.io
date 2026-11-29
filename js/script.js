@@ -7,7 +7,6 @@ async function getMinecraftUsername(uuid) {
       const response = await fetch(
           `https://mc-api.io/name/${uuid}`
       );
-
       if (!response.ok) return "??";
 
       const data = await response.json();
