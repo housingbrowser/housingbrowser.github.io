@@ -10,18 +10,24 @@
   </style>
 </head>
 <body>
+  <onload="attemptLogin()">
+
+
   <section id="login">
   <img src="https://housingbrowser.github.io/assets/sprites/login-screen.png" id="log-in-ornament" style='height: 400px;'>
+
   <button><img
     onclick="loginDiscord()"
     src="https://housingbrowser.github.io/assets/buttons/discord-log-in/discordbuttonup.png"
     style='height: 30px;'>
   </button>
+
   <button><img
     src="https://housingbrowser.github.io/assets/buttons/guest-log-in/guestbuttonup.png"
     onclick="window.location.href='/homepage/';"
     style='height: 30px;'
   </button>
+
   </section>
   <script type="module" src="js/login.js"></script>
 </body>
