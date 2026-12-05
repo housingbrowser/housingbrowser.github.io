@@ -34,3 +34,6 @@ async function attemptLogin() {
 
 window.attemptLogin = attemptLogin;
 window.loginDiscord = loginDiscord;
+
+
+attemptLogin();
