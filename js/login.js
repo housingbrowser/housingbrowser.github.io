@@ -9,6 +9,7 @@ function loginDiscord() {
 // 2.) If the token is not correct delete the token from the storage.
 
 async function autoLogin() {
+  consol.log("autoLogin Ran");
   const token = localStorage.getItem("token");
   if (!token) return null; // Prevent it from crashing when an new user or guest enters the page.
 
@@ -24,6 +25,7 @@ async function autoLogin() {
 }
 
 async function attemptLogin() {
+  consol.log("attemptLogin Ran");
   const login = await autoLogin();
   if (login) {
     window.location.href='/homepage/';
