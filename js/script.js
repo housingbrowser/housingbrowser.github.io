@@ -33,10 +33,10 @@ function fetchHomePage() {
       const grid = document.getElementById("grid");
 
       // Entries will make index work because it gives every box an number
-      for (const [index, h] of data.houses.entries()) {
+      for (const [index, h] of data.houses.entries()) { // Animation Line (Add to other pages gtg)
         const box = document.createElement("div");
           box.className = "house";
-          box.style.animationDelay = `${index * 10}ms`;
+          box.style.animationDelay = `${index * 45}ms`; // Animation Line (Add to other pages gtg)
 
         // House Name
         const housename = document.createElement("div");
