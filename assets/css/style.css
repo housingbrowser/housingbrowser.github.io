@@ -12,6 +12,7 @@
   image-rendering: pixelated;
   image-rendering: crisp-edges;
   position: relative;
+  animation: house-enter 0.35s;
 }
 
 .ownerskin {
@@ -40,7 +41,7 @@
   font-weight: bold;
 }
 
-@keyframes house-in {
+@keyframes house-enter {
   from {
     opacity: 0;
     transform: translateY(8px);
