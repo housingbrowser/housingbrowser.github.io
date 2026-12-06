@@ -47,7 +47,7 @@ function fetchHomePage() {
         houseskin.src = `https://render.crafty.gg/3d/bust/${h.owner_uuid}`;
         houseskin.className = "ownerskin"
         // NOTE TO SELF: When editing CSS details on an image use .style
-        houseskin.style.width = "50px"
+        houseskin.style.width = "100px"
 
 
 

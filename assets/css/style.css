@@ -38,6 +38,15 @@ body {
   font-size: 30px;
 }
 
+#ownerskin {
+  position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+
+
+
 #loadmore {
     width: 125px;
     aspect-ratio: 68 / 14;
