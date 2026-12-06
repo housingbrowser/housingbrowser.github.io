@@ -11,7 +11,15 @@
   image-rendering: -moz-crisp-edges;
   image-rendering: pixelated;
   image-rendering: crisp-edges;
+  position: relative;
 }
+
+.ownerskin {
+  position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, 284px);
@@ -38,11 +46,6 @@ body {
   font-size: 30px;
 }
 
-#ownerskin {
-  position: absolute;
-    right: 0;
-    bottom: 0;
-}
 
 
 
