@@ -46,7 +46,7 @@ function fetchHomePage() {
         // NOTE TO SELF: Don't Declare changes to a variables constant using const lol
         houseskin.src = `https://render.crafty.gg/3d/bust/${h.owner_uuid}`;
         houseskin.className = "ownerskin"
-        box.appendChild(houseskin);
+        houseskin.width = "50px"
 
 
 
@@ -61,6 +61,8 @@ function fetchHomePage() {
         });
 
         box.append(housename, owner);
+        grid.appendChild(box);
+        box.appendChild(houseskin);
         grid.appendChild(box);
       }
     grid.appendChild(document.getElementById("loadmore"));
