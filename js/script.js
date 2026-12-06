@@ -50,8 +50,6 @@ function fetchHomePage() {
         houseskin.style.width = "100px"
 
 
-
-
         // Owner
         const owner = document.createElement("div");
         owner.className = "owner";

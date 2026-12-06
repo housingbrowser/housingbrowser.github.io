@@ -49,7 +49,17 @@ function fetchTrending() {
           owner.textContent = "/visit " + username;
         });
 
+
+        // Owner Skin
+        const houseskin = document.createElement("img");
+        // NOTE TO SELF: Don't Declare changes to a variables constant using const lol
+        houseskin.src = `https://render.crafty.gg/3d/bust/${h.owner_uuid}`;
+        houseskin.className = "ownerskin"
+        // NOTE TO SELF: When editing CSS details on an image use .style
+        houseskin.style.width = "100px"
+
         box.append(housename, owner);
+        box.appendChild(houseskin);
         grid.appendChild(box);
       }
     grid.appendChild(document.getElementById("loadmore"));
