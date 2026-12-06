@@ -18,6 +18,8 @@
   position: absolute;
     right: 0;
     bottom: 0;
+    padding: .2rem 1rem;
+  padding: .85rem 1rem;
 }
 
 .grid {
