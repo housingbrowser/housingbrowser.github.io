@@ -60,8 +60,8 @@ function fetchHomePage() {
           owner.textContent = "/visit " + username;
         });
 
+        // Add Items to the house card then add the card to the list
         box.append(housename, owner);
-        grid.appendChild(box);
         box.appendChild(houseskin);
         grid.appendChild(box);
       }
