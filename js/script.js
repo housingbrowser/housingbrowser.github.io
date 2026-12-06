@@ -46,7 +46,8 @@ function fetchHomePage() {
         // NOTE TO SELF: Don't Declare changes to a variables constant using const lol
         houseskin.src = `https://render.crafty.gg/3d/bust/${h.owner_uuid}`;
         houseskin.className = "ownerskin"
-        houseskin.width = "50px"
+        // NOTE TO SELF: When editing CSS details on an image use .style
+        houseskin.style.width = "50px"
 
 
 
