@@ -35,10 +35,20 @@ function fetchHomePage() {
       for (const h of data.houses) {
         const box = document.createElement("div");
           box.className = "house";
+
         // House Name
         const housename = document.createElement("div");
         housename.className = "housename";
         setMinecraftColors(housename, h.name)
+
+        // Owner Skin
+        const houseskin = document.createElement("img");
+        const houseskin.src = url('https://render.crafty.gg/3d/bust/${h.owner_uuid}')
+        const houseskin.className = "ownerskin"
+        box.appendChild(houseskin);
+
+
+
 
         // Owner
         const owner = document.createElement("div");
