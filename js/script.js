@@ -44,7 +44,7 @@ function fetchHomePage() {
         // Owner Skin
         const houseskin = document.createElement("img");
         // NOTE TO SELF: Don't Declare changes to a variables constant using const lol
-        houseskin.src = url('https://render.crafty.gg/3d/bust/${h.owner_uuid}')
+        houseskin.src = "url('https://render.crafty.gg/3d/bust/${h.owner_uuid}')";
         houseskin.className = "ownerskin"
         box.appendChild(houseskin);
 
