@@ -32,9 +32,11 @@ function fetchHomePage() {
     .then(data => {
       const grid = document.getElementById("grid");
 
-      for (const h of data.houses) {
+      // Entries will make index work because it gives every box an number
+      for (const [index, h] of data.houses.entries()) {
         const box = document.createElement("div");
           box.className = "house";
+          box.style.animationDelay = `${index * 10}ms`;
 
         // House Name
         const housename = document.createElement("div");

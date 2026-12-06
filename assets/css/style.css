@@ -12,7 +12,7 @@
   image-rendering: pixelated;
   image-rendering: crisp-edges;
   position: relative;
-  animation: house-enter 0.35s;
+  animation: house-enter 0.35s both;
 }
 
 .ownerskin {
