@@ -52,9 +52,11 @@ function fetchTerm(term) {
         return;
       }
 
-      for (const h of data.houses) {
+      for (const [index, h] of data.houses.entries()) { // Animation Line (Add to other pages gtg)
         const box = document.createElement("div");
           box.className = "house";
+          box.style.animationDelay = `${index * 45}ms`; // Animation Line (Add to other pages gtg)
+          
         // House Name
         const housename = document.createElement("div");
         housename.className = "housename";

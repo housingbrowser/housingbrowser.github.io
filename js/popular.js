@@ -32,7 +32,7 @@ function fetchPopular() {
     .then(data => {
       const grid = document.getElementById("grid");
 
-      for (const h of data.houses) {
+      for (const [index, h] of data.houses.entries()) { // Animation Line (Add to other pages gtg)
         const box = document.createElement("div");
           box.className = "house";
         // House Name
